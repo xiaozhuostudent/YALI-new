@@ -1,0 +1,44 @@
+version: '3.9'
+
+services:
+  judge0-postgres:
+    image: postgres:15
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: judge0
+      POSTGRES_PASSWORD: judge0
+      POSTGRES_DB: judge0
+    volumes:
+      - judge0-postgres-data:/var/lib/postgresql/data
+
+  judge0-redis:
+    image: redis:7
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+    volumes:
+      - judge0-redis-data:/data
+
+  judge0-api:
+    image: judge0/judge0:latest
+    restart: unless-stopped
+    depends_on:
+      - judge0-postgres
+      - judge0-redis
+    ports:
+      - "2358:2358"
+    environment:
+      DB_HOST: judge0-postgres
+      DB_PORT: 5432
+      DB_USERNAME: judge0
+      DB_PASSWORD: judge0
+      DB_NAME: judge0
+      REDIS_HOST: judge0-redis
+      REDIS_PORT: 6379
+      DISABLE_SANDBOX: "false"
+      ALLOWED_ORIGINS: "*"
+      SUBMISSION_WAIT: "true"
+      MAX_QUEUE_SIZE: 50
+
+volumes:
+  judge0-postgres-data:
+  judge0-redis-data:

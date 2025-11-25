@@ -1,0 +1,1113 @@
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective settings
+[WARNING] Expected root element 'settings' but found 'mirrors' (position: START_TAG seen <mirrors>... @1:10)  @ /Users/xueshizhuo/.m2/settings.xml, line 1, column 10
+[WARNING] 
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------------< cn.edu.zjut:back >--------------------------
+[INFO] Building back 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.3.5:run (default-cli) > test-compile @ back >>>
+[INFO] 
+[INFO] --- graphqlcodegen:1.61.5:generate (dgs-codegen) @ back ---
+[INFO] expanded schema paths: []
+[INFO] changed schema files: []
+[INFO] no files to generate
+[INFO] 
+[INFO] --- build-helper:3.5.0:add-source (add-dgs-source) @ back ---
+[INFO] Source directory: /Users/xueshizhuo/Documents/all_实验/大三上/javaee/课设开发归档/code/back/target/generated-sources added.
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ back ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ back ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ back ---
+[INFO] skip non existing resourceDirectory /Users/xueshizhuo/Documents/all_实验/大三上/javaee/课设开发归档/code/back/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ back ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.3.5:run (default-cli) < test-compile @ back <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.3.5:run (default-cli) @ back ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2025-11-25T16:42:56.865+08:00  INFO 67124 --- [back] [  restartedMain] cn.edu.zjut.back.BackApplication         : Starting BackApplication using Java 23.0.2 with PID 67124 (/Users/xueshizhuo/Documents/all_实验/大三上/javaee/课设开发归档/code/back/target/classes started by xueshizhuo in /Users/xueshizhuo/Documents/all_实验/大三上/javaee/课设开发归档/code/back)
+2025-11-25T16:42:56.865+08:00  INFO 67124 --- [back] [  restartedMain] cn.edu.zjut.back.BackApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-11-25T16:42:56.881+08:00  INFO 67124 --- [back] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-25T16:42:56.881+08:00  INFO 67124 --- [back] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-25T16:42:57.209+08:00  INFO 67124 --- [back] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-11-25T16:42:57.215+08:00  INFO 67124 --- [back] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-25T16:42:57.215+08:00  INFO 67124 --- [back] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2025-11-25T16:42:57.230+08:00  INFO 67124 --- [back] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-25T16:42:57.230+08:00  INFO 67124 --- [back] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 341 ms
+2025-11-25T16:42:57.259+08:00  INFO 67124 --- [back] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-25T16:42:57.320+08:00  INFO 67124 --- [back] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@700ad721
+2025-11-25T16:42:57.321+08:00  INFO 67124 --- [back] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+2025-11-25T16:42:57.448+08:00  WARN 67124 --- [back] [  restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: e0a94b4f-2534-4d0c-afc5-f381e0a0fa0a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-25T16:42:57.450+08:00  INFO 67124 --- [back] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-11-25T16:42:57.574+08:00  INFO 67124 --- [back] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-25T16:42:57.587+08:00  INFO 67124 --- [back] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-11-25T16:42:57.591+08:00  INFO 67124 --- [back] [  restartedMain] o.s.s.config.TaskSchedulerRouter         : No TaskScheduler/ScheduledExecutorService bean found for scheduled processing
+2025-11-25T16:42:57.592+08:00  INFO 67124 --- [back] [  restartedMain] cn.edu.zjut.back.BackApplication         : Started BackApplication in 0.825 seconds (process running for 0.963)
+2025-11-25T16:42:59.558+08:00  INFO 67124 --- [back] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-25T16:42:59.558+08:00  INFO 67124 --- [back] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-25T16:42:59.559+08:00  INFO 67124 --- [back] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@282e15b8] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@658796862 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM course WHERE status = 1
+==> Parameters: 
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+<==        Row: 1, JavaEE演示课程-1764054808, DEMO-1764054808, <<BLOB>>, 2, 张教师, 60, 0, 4, 2024-2025-1, 1, 2025-11-25 07:13:28, 2025-11-25 07:13:28
+<==        Row: 2, JavaEE演示课程-1764055530, DEMO-1764055530, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==      Total: 2
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@282e15b8]
+Creating a new SqlSession
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6ac74b30] was not registered for synchronization because synchronization is not active
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@752955a7] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@54503783 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+JDBC Connection [HikariProxyConnection@78675501 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_student_exam WHERE student_id = ? ORDER BY start_time DESC
+==>  Preparing: SELECT c.* FROM course c INNER JOIN enrollment e ON c.id = e.course_id WHERE e.student_id = ? AND e.status = 1
+==> Parameters: 1(Long)
+==> Parameters: 1(Long)
+<==      Total: 0
+<==    Columns: id, exam_paper_id, student_id, student_name, student_number, start_time, submit_time, total_score, objective_score, subjective_score, status, ip_address, answer_sheet, grader_id, grader_name, grade_time, feedback
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6ac74b30]
+<==        Row: 1, 2, 1, 张三, 2021001, 2025-11-30 14:05:00, 2025-11-30 14:50:00, 45, 25, null, graded, null, <<BLOB>>, null, null, null, <<BLOB>>
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@752955a7]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@22a8663a] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@745507871 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM homework_submission WHERE student_id = ?
+==> Parameters: 1(Long)
+<==      Total: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@22a8663a]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@371f4a48] was not registered for synchronization because synchronization is not active
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@43c278ed] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1292213989 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+JDBC Connection [HikariProxyConnection@970502875 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT c.* FROM course c INNER JOIN enrollment e ON c.id = e.course_id WHERE e.student_id = ? AND e.status = 1
+==>  Preparing: SELECT * FROM course WHERE status = 1
+==> Parameters: 
+==> Parameters: 1(Long)
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+<==      Total: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@43c278ed]
+<==        Row: 1, JavaEE演示课程-1764054808, DEMO-1764054808, <<BLOB>>, 2, 张教师, 60, 0, 4, 2024-2025-1, 1, 2025-11-25 07:13:28, 2025-11-25 07:13:28
+<==        Row: 2, JavaEE演示课程-1764055530, DEMO-1764055530, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==      Total: 2
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@371f4a48]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@14cb2464] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@437045389 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM homework_submission WHERE student_id = ?
+==> Parameters: 1(Long)
+<==      Total: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@14cb2464]
+Creating a new SqlSession
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@12d6e01b] was not registered for synchronization because synchronization is not active
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6d740858] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@470879281 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+JDBC Connection [HikariProxyConnection@1672739718 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM course WHERE status = 1
+==>  Preparing: SELECT c.* FROM course c INNER JOIN enrollment e ON c.id = e.course_id WHERE e.student_id = ? AND e.status = 1
+==> Parameters: 
+==> Parameters: 1(Long)
+<==      Total: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6d740858]
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+<==        Row: 1, JavaEE演示课程-1764054808, DEMO-1764054808, <<BLOB>>, 2, 张教师, 60, 0, 4, 2024-2025-1, 1, 2025-11-25 07:13:28, 2025-11-25 07:13:28
+<==        Row: 2, JavaEE演示课程-1764055530, DEMO-1764055530, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==      Total: 2
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@12d6e01b]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@579b9142] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1499231681 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM user WHERE id = ?
+==> Parameters: 4(Long)
+<==    Columns: id, username, password, real_name, email, phone, role, avatar, status, create_time, update_time
+<==        Row: 4, student001, $2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi, 王同学, wang@zjut.edu.cn, null, STUDENT, null, 1, 2025-11-24 15:07:51, 2025-11-24 15:07:51
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@579b9142]
+Creating a new SqlSession
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@70245218] was not registered for synchronization because synchronization is not active
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@677d05eb] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1532635421 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+JDBC Connection [HikariProxyConnection@1516271882 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_student_exam WHERE student_id = ? ORDER BY start_time DESC
+==>  Preparing: SELECT c.* FROM course c INNER JOIN enrollment e ON c.id = e.course_id WHERE e.student_id = ? AND e.status = 1
+==> Parameters: 1(Long)
+==> Parameters: 1(Long)
+<==      Total: 0
+<==    Columns: id, exam_paper_id, student_id, student_name, student_number, start_time, submit_time, total_score, objective_score, subjective_score, status, ip_address, answer_sheet, grader_id, grader_name, grade_time, feedback
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@677d05eb]
+<==        Row: 1, 2, 1, 张三, 2021001, 2025-11-30 14:05:00, 2025-11-30 14:50:00, 45, 25, null, graded, null, <<BLOB>>, null, null, null, <<BLOB>>
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@70245218]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6d528624] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@204121090 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM user WHERE id = ?
+==> Parameters: 4(Long)
+<==    Columns: id, username, password, real_name, email, phone, role, avatar, status, create_time, update_time
+<==        Row: 4, student001, $2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi, 王同学, wang@zjut.edu.cn, null, STUDENT, null, 1, 2025-11-24 15:07:51, 2025-11-24 15:07:51
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6d528624]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@78e5b8e0] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@895869118 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT c.* FROM course c INNER JOIN enrollment e ON c.id = e.course_id WHERE e.student_id = ? AND e.status = 1
+==> Parameters: 4(Long)
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+<==        Row: 2, JavaEE演示课程-1764055530, DEMO-1764055530, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@78e5b8e0]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@228ef1bd] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1869945724 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_question_bank WHERE course_id = ? AND status = 'active' ORDER BY create_time DESC
+==> Parameters: 1(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9007, 1, multiple_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9019, 1, short_answer, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9018, 1, fill_blank, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9017, 1, fill_blank, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9016, 1, fill_blank, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9015, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9014, 1, true_false, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9013, 1, true_false, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9012, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9011, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9010, 1, multiple_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9009, 1, multiple_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9008, 1, multiple_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9006, 1, multiple_choice, hard, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9005, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9004, 1, single_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9003, 1, single_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9002, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9001, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 1, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, Java基础, Java特性, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 7, 1, programming, hard, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 20, Java,算法, 排序算法, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 6, 1, short_answer, hard, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 15, Java,equals, Java对象比较, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 5, 1, fill_blank, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 10, Java基础, 基本数据类型, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 4, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, String, String类, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 3, 1, multiple_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 10, Java基础, Java关键字, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 2, 1, single_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, Java,继承, Java继承机制, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==      Total: 26
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@228ef1bd]
+Creating a new SqlSession
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@69c1bbd1] was not registered for synchronization because synchronization is not active
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@672afabb] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@371784311 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT c.* FROM course c INNER JOIN enrollment e ON c.id = e.course_id WHERE e.student_id = ? AND e.status = 1
+JDBC Connection [HikariProxyConnection@2111415134 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT * FROM course WHERE status = 1
+==> Parameters: 
+==> Parameters: 1(Long)
+<==      Total: 0
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@69c1bbd1]
+<==        Row: 1, JavaEE演示课程-1764054808, DEMO-1764054808, <<BLOB>>, 2, 张教师, 60, 0, 4, 2024-2025-1, 1, 2025-11-25 07:13:28, 2025-11-25 07:13:28
+<==        Row: 2, JavaEE演示课程-1764055530, DEMO-1764055530, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==      Total: 2
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@672afabb]
+Creating a new SqlSession
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7effb33f] was not registered for synchronization because synchronization is not active
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@50868f8f] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@48280341 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+JDBC Connection [HikariProxyConnection@1786991722 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_student_exam WHERE student_id = ? ORDER BY start_time DESC
+==>  Preparing: SELECT c.* FROM course c INNER JOIN enrollment e ON c.id = e.course_id WHERE e.student_id = ? AND e.status = 1
+==> Parameters: 1(Long)
+==> Parameters: 1(Long)
+<==      Total: 0
+<==    Columns: id, exam_paper_id, student_id, student_name, student_number, start_time, submit_time, total_score, objective_score, subjective_score, status, ip_address, answer_sheet, grader_id, grader_name, grade_time, feedback
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7effb33f]
+<==        Row: 1, 2, 1, 张三, 2021001, 2025-11-30 14:05:00, 2025-11-30 14:50:00, 45, 25, null, graded, null, <<BLOB>>, null, null, null, <<BLOB>>
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@50868f8f]
+2025-11-25T16:52:54.102+08:00  WARN 67124 --- [back] [nio-8080-exec-5] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'studentId' for method parameter type Long is not present]
+2025-11-25T16:53:00.084+08:00  WARN 67124 --- [back] [nio-8080-exec-7] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'studentId' for method parameter type Long is not present]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@46ef30f2] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@24715861 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM course WHERE teacher_id = ?
+==> Parameters: 1(Long)
+<==      Total: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@46ef30f2]
+2025-11-25T16:53:05.482+08:00  WARN 67124 --- [back] [io-8080-exec-10] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'studentId' for method parameter type Long is not present]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5c7b325e] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1081922544 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT * FROM course WHERE status = 1
+==> Parameters: 
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+<==        Row: 1, JavaEE演示课程-1764054808, DEMO-1764054808, <<BLOB>>, 2, 张教师, 60, 0, 4, 2024-2025-1, 1, 2025-11-25 07:13:28, 2025-11-25 07:13:28
+<==        Row: 2, JavaEE演示课程-1764055530, DEMO-1764055530, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==      Total: 2
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5c7b325e]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1b262b0f] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@961356031 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT * FROM course WHERE status = 1
+==> Parameters: 
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+<==        Row: 1, JavaEE演示课程-1764054808, DEMO-1764054808, <<BLOB>>, 2, 张教师, 60, 0, 4, 2024-2025-1, 1, 2025-11-25 07:13:28, 2025-11-25 07:13:28
+<==        Row: 2, JavaEE演示课程-1764055530, DEMO-1764055530, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==      Total: 2
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1b262b0f]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1f3688a3] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@722149024 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM user WHERE id = ?
+==> Parameters: 4(Long)
+<==    Columns: id, username, password, real_name, email, phone, role, avatar, status, create_time, update_time
+<==        Row: 4, student001, $2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi, 王同学, wang@zjut.edu.cn, null, STUDENT, null, 1, 2025-11-24 15:07:51, 2025-11-24 15:07:51
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1f3688a3]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7f9fe2e9] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1493907959 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT c.* FROM course c INNER JOIN enrollment e ON c.id = e.course_id WHERE e.student_id = ? AND e.status = 1
+==> Parameters: 4(Long)
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+<==        Row: 2, JavaEE演示课程-1764055530, DEMO-1764055530, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7f9fe2e9]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3f063443] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1535769067 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_question_bank WHERE course_id = ? AND status = 'active' ORDER BY create_time DESC
+==> Parameters: 1(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9007, 1, multiple_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9019, 1, short_answer, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9018, 1, fill_blank, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9017, 1, fill_blank, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9016, 1, fill_blank, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9015, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9014, 1, true_false, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9013, 1, true_false, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9012, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9011, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9010, 1, multiple_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9009, 1, multiple_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9008, 1, multiple_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9006, 1, multiple_choice, hard, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9005, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9004, 1, single_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9003, 1, single_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9002, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 9001, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 1, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, Java基础, Java特性, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 7, 1, programming, hard, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 20, Java,算法, 排序算法, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 6, 1, short_answer, hard, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 15, Java,equals, Java对象比较, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 5, 1, fill_blank, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 10, Java基础, 基本数据类型, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 4, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, String, String类, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 3, 1, multiple_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 10, Java基础, Java关键字, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 2, 1, single_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, Java,继承, Java继承机制, 0, 1, 张教授, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==      Total: 26
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3f063443]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@64dc4c7] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@63705078 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM user WHERE username = ?
+==> Parameters: admin(String)
+<==    Columns: id, username, password, real_name, email, phone, role, avatar, status, create_time, update_time
+<==        Row: 1, admin, $2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi, 系统管理员, admin@zjut.edu.cn, null, ADMIN, null, 1, 2025-11-24 15:07:51, 2025-11-25 07:23:25
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@64dc4c7]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7a6ba09e] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1354728079 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT * FROM user WHERE username = ?
+==> Parameters: teacher001(String)
+<==    Columns: id, username, password, real_name, email, phone, role, avatar, status, create_time, update_time
+<==        Row: 2, teacher001, $2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi, 张教师, zhang@zjut.edu.cn, null, TEACHER, null, 1, 2025-11-24 15:07:51, 2025-11-24 15:07:51
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7a6ba09e]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@b711c96] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@941235573 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM user WHERE username = ?
+==> Parameters: student001(String)
+<==    Columns: id, username, password, real_name, email, phone, role, avatar, status, create_time, update_time
+<==        Row: 4, student001, $2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi, 王同学, wang@zjut.edu.cn, null, STUDENT, null, 1, 2025-11-24 15:07:51, 2025-11-24 15:07:51
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@b711c96]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@48be0e37] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@563322570 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM user WHERE id = ?
+==> Parameters: 2(Long)
+<==    Columns: id, username, password, real_name, email, phone, role, avatar, status, create_time, update_time
+<==        Row: 2, teacher001, $2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi, 张教师, zhang@zjut.edu.cn, null, TEACHER, null, 1, 2025-11-24 15:07:51, 2025-11-24 15:07:51
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@48be0e37]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@40f13b15] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@758671946 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: INSERT INTO course (course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time) VALUES (?, ?, ?, ?, ?, ?, 0, ?, ?, 1, NOW(), NOW())
+==> Parameters: JavaEE演示课程-1764061306(String), DEMO-1764061306(String), 自动化脚本创建的课程 1764061306(String), 2(Long), 张教师(String), 60(Integer), 4(Integer), 2024-2025-1(String)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@40f13b15]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@43e5af10] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1155412623 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM course WHERE status = 1
+==> Parameters: 
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+<==        Row: 1, JavaEE演示课程-1764054808, DEMO-1764054808, <<BLOB>>, 2, 张教师, 60, 0, 4, 2024-2025-1, 1, 2025-11-25 07:13:28, 2025-11-25 07:13:28
+<==        Row: 2, JavaEE演示课程-1764055530, DEMO-1764055530, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 3, JavaEE演示课程-1764061306, DEMO-1764061306, <<BLOB>>, 2, 张教师, 60, 0, 4, 2024-2025-1, 1, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 3
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@43e5af10]
+Creating a new SqlSession
+Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b]
+JDBC Connection [HikariProxyConnection@1088341333 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will be managed by Spring
+==>  Preparing: SELECT * FROM course WHERE id = ?
+==> Parameters: 3(Long)
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+<==        Row: 3, JavaEE演示课程-1764061306, DEMO-1764061306, <<BLOB>>, 2, 张教师, 60, 0, 4, 2024-2025-1, 1, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b] from current transaction
+==>  Preparing: SELECT * FROM enrollment WHERE student_id = ? AND course_id = ?
+==> Parameters: 4(Long), 3(Long)
+<==      Total: 0
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b] from current transaction
+==>  Preparing: SELECT * FROM user WHERE id = ?
+==> Parameters: 4(Long)
+<==    Columns: id, username, password, real_name, email, phone, role, avatar, status, create_time, update_time
+<==        Row: 4, student001, $2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi, 王同学, wang@zjut.edu.cn, null, STUDENT, null, 1, 2025-11-24 15:07:51, 2025-11-24 15:07:51
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b] from current transaction
+==>  Preparing: INSERT INTO enrollment (student_id, student_name, course_id, course_name, enroll_time, status) VALUES (?, ?, ?, ?, NOW(), 1)
+==> Parameters: 4(Long), 王同学(String), 3(Long), JavaEE演示课程-1764061306(String)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b] from current transaction
+==>  Preparing: UPDATE course SET current_students = current_students + 1 WHERE id = ?
+==> Parameters: 3(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b]
+Transaction synchronization committing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b]
+Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b]
+Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d5c239b]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6978d790] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1311827313 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT c.* FROM course c INNER JOIN enrollment e ON c.id = e.course_id WHERE e.student_id = ? AND e.status = 1
+==> Parameters: 4(Long)
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+<==        Row: 2, JavaEE演示课程-1764055530, DEMO-1764055530, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 3, JavaEE演示课程-1764061306, DEMO-1764061306, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 2
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6978d790]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2445ccc6] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@659808628 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM course WHERE teacher_id = ?
+==> Parameters: 2(Long)
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+<==        Row: 1, JavaEE演示课程-1764054808, DEMO-1764054808, <<BLOB>>, 2, 张教师, 60, 0, 4, 2024-2025-1, 1, 2025-11-25 07:13:28, 2025-11-25 07:13:28
+<==        Row: 2, JavaEE演示课程-1764055530, DEMO-1764055530, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 07:25:30, 2025-11-25 07:25:30
+<==        Row: 3, JavaEE演示课程-1764061306, DEMO-1764061306, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 3
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2445ccc6]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@32080223] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1447427063 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM course WHERE id = ?
+==> Parameters: 3(Long)
+<==    Columns: id, course_name, course_code, description, teacher_id, teacher_name, max_students, current_students, credit, semester, status, create_time, update_time
+<==        Row: 3, JavaEE演示课程-1764061306, DEMO-1764061306, <<BLOB>>, 2, 张教师, 60, 1, 4, 2024-2025-1, 1, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@32080223]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@e8db62a] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1351752846 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: INSERT INTO homework (course_id, course_name, title, description, deadline, total_score, attachment_url, status, create_time, update_time) VALUES (?, ?, ?, ?, ?, ?, ?, 1, NOW(), NOW())
+==> Parameters: 3(Long), JavaEE演示课程-1764061306(String), 第1次自动化演练(String), 请提交一段后端API自动化脚本(String), 2025-12-02T09:01:46(LocalDateTime), 100(Integer), storage/resources/documents/课件/demo.pdf(String)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@e8db62a]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@47afb7c1] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@693902603 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM homework WHERE course_id = ?
+==> Parameters: 3(Long)
+<==    Columns: id, course_id, course_name, title, description, deadline, total_score, attachment_url, status, create_time, update_time
+<==        Row: 2, 3, JavaEE演示课程-1764061306, 第1次自动化演练, <<BLOB>>, 2025-12-02 09:01:46, 100, storage/resources/documents/课件/demo.pdf, 1, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@47afb7c1]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@754bf11b] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@682083192 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM homework WHERE id = ?
+==> Parameters: 2(Long)
+<==    Columns: id, course_id, course_name, title, description, deadline, total_score, attachment_url, status, create_time, update_time
+<==        Row: 2, 3, JavaEE演示课程-1764061306, 第1次自动化演练, <<BLOB>>, 2025-12-02 09:01:46, 100, storage/resources/documents/课件/demo.pdf, 1, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@754bf11b]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2a5e5470] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@3652361 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM user WHERE id = ?
+==> Parameters: 4(Long)
+<==    Columns: id, username, password, real_name, email, phone, role, avatar, status, create_time, update_time
+<==        Row: 4, student001, $2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi, 王同学, wang@zjut.edu.cn, null, STUDENT, null, 1, 2025-11-24 15:07:51, 2025-11-24 15:07:51
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2a5e5470]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@72c85a18] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@210259585 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: INSERT INTO homework_submission (homework_id, student_id, student_name, content, attachment_url, status, submit_time) VALUES (?, ?, ?, ?, ?, 1, NOW())
+==> Parameters: 2(Long), 4(Long), 王同学(String), 自动化测试脚本已提交(String), storage/resources/documents/作业/demo-homework.md(String)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@72c85a18]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4aefb3d9] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1703164227 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT * FROM homework_submission WHERE homework_id = ?
+==> Parameters: 2(Long)
+<==    Columns: id, homework_id, student_id, student_name, content, attachment_url, score, feedback, status, submit_time, grade_time
+<==        Row: 2, 2, 4, 王同学, <<BLOB>>, storage/resources/documents/作业/demo-homework.md, null, <<BLOB>>, 1, 2025-11-25 09:01:46, null
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4aefb3d9]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4cd2d7af] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1182470415 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_exam_paper WHERE course_id = ? ORDER BY create_time DESC
+==> Parameters: 1(Long)
+<==    Columns: id, course_id, course_name, title, description, total_score, pass_score, duration, start_time, end_time, exam_type, shuffle_questions, shuffle_options, show_answer, allow_review, creator_id, creator_name, status, create_time, update_time
+<==        Row: 999, 1, Javaä¼ä¸šçº§å¼€å‘, ã€æ¼”ç¤ºã€‘Javaä¼ä¸šçº§å¼€å‘æœŸæœ«è€ƒè¯•, <<BLOB>>, 100, 60, 60, 2025-11-25 09:01:46, 2025-12-25 09:01:46, online, 0, 0, 1, 1, 1, ç®¡ç†å‘˜, published, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 1, 1, Java程序设计, Java程序设计期中考试, <<BLOB>>, 100, 60, 120, 2025-12-10 09:00:00, 2025-12-10 11:30:00, online, 1, 1, 0, 1, 1, 张教授, published, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 2, 1, Java程序设计, Java面向对象编程测验, <<BLOB>>, 50, 30, 60, 2025-11-30 14:00:00, 2025-11-30 15:30:00, online, 1, 1, 1, 1, 1, 张教授, published, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==      Total: 3
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4cd2d7af]
+Creating a new SqlSession
+Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5716c574]
+JDBC Connection [HikariProxyConnection@807769439 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will be managed by Spring
+==>  Preparing: SELECT * FROM tb_student_exam WHERE exam_paper_id = ? AND student_id = ?
+==> Parameters: 999(Long), 5(Long)
+<==      Total: 0
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5716c574]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5716c574] from current transaction
+==>  Preparing: INSERT INTO tb_student_exam (exam_paper_id, student_id, student_name, student_number, start_time, status, ip_address) VALUES (?, ?, ?, ?, ?, ?, ?)
+==> Parameters: 999(Long), 5(Long), 演示学生(String), 20219999(String), 2025-11-25T17:01:46.821281(LocalDateTime), in_progress(String), 0:0:0:0:0:0:0:1(String)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5716c574]
+Transaction synchronization committing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5716c574]
+Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5716c574]
+Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5716c574]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@17eebd15] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@759501206 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT qb.* FROM tb_question_bank qb JOIN tb_exam_question eq ON qb.id = eq.question_id WHERE eq.exam_paper_id = ? ORDER BY eq.question_order
+==> Parameters: 999(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9001, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9002, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9003, 1, single_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9004, 1, single_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9005, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9006, 1, multiple_choice, hard, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9007, 1, multiple_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9008, 1, multiple_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9009, 1, multiple_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9010, 1, multiple_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9011, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9012, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9013, 1, true_false, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9014, 1, true_false, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9015, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9016, 1, fill_blank, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9017, 1, fill_blank, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9018, 1, fill_blank, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==        Row: 9019, 1, short_answer, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 19
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@17eebd15]
+Creating a new SqlSession
+Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+JDBC Connection [HikariProxyConnection@951807306 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will be managed by Spring
+==>  Preparing: SELECT * FROM tb_student_exam WHERE id = ?
+==> Parameters: 11(Long)
+<==    Columns: id, exam_paper_id, student_id, student_name, student_number, start_time, submit_time, total_score, objective_score, subjective_score, status, ip_address, answer_sheet, grader_id, grader_name, grade_time, feedback
+<==        Row: 11, 999, 5, 演示学生, 20219999, 2025-11-25 17:01:47, null, null, null, null, in_progress, 0:0:0:0:0:0:0:1, <<BLOB>>, null, null, null, <<BLOB>>
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9001(Long), 1(Integer), A(String), 2025-11-25T17:01:46.860621(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9002(Long), 2(Integer), A(String), 2025-11-25T17:01:46.861491(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9003(Long), 3(Integer), B(String), 2025-11-25T17:01:46.862007(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9004(Long), 4(Integer), A(String), 2025-11-25T17:01:46.862505(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9005(Long), 5(Integer), A(String), 2025-11-25T17:01:46.863039(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9006(Long), 6(Integer), A,B,C,D(String), 2025-11-25T17:01:46.863573(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9007(Long), 7(Integer), A,B,C,D,E(String), 2025-11-25T17:01:46.864223(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9008(Long), 8(Integer), A,B,C,D(String), 2025-11-25T17:01:46.864827(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9009(Long), 9(Integer), A,B,C,D(String), 2025-11-25T17:01:46.865571(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9010(Long), 10(Integer), A,B,C,D(String), 2025-11-25T17:01:46.866102(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9011(Long), 11(Integer), true(String), 2025-11-25T17:01:46.866600(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9012(Long), 12(Integer), false(String), 2025-11-25T17:01:46.867168(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9013(Long), 13(Integer), true(String), 2025-11-25T17:01:46.867704(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9014(Long), 14(Integer), false(String), 2025-11-25T17:01:46.868149(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: INSERT INTO tb_student_answer (student_exam_id, question_id, question_order, student_answer, answer_time) VALUES (?, ?, ?, ?, ?)
+==> Parameters: 11(Long), 9015(Long), 15(Integer), false(String), 2025-11-25T17:01:46.868668(LocalDateTime)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_student_answer WHERE student_exam_id = ? ORDER BY question_order
+==> Parameters: 11(Long)
+<==    Columns: id, student_exam_id, question_id, question_order, student_answer, is_correct, score, answer_time
+<==        Row: 107, 11, 9001, 1, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 108, 11, 9002, 2, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 109, 11, 9003, 3, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 110, 11, 9004, 4, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 111, 11, 9005, 5, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 112, 11, 9006, 6, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 113, 11, 9007, 7, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 114, 11, 9008, 8, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 115, 11, 9009, 9, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 116, 11, 9010, 10, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 117, 11, 9011, 11, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 118, 11, 9012, 12, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 119, 11, 9013, 13, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 120, 11, 9014, 14, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==        Row: 121, 11, 9015, 15, <<BLOB>>, null, null, 2025-11-25 17:01:47
+<==      Total: 15
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9001(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9001, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: A(String), true(Boolean), 5(Integer), 107(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9002(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9002, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: A(String), true(Boolean), 5(Integer), 108(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9003(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9003, 1, single_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: B(String), true(Boolean), 5(Integer), 109(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9004(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9004, 1, single_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: A(String), true(Boolean), 5(Integer), 110(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9005(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9005, 1, single_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: A(String), true(Boolean), 5(Integer), 111(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9006(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9006, 1, multiple_choice, hard, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: A,B,C,D(String), true(Boolean), 5(Integer), 112(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9007(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9007, 1, multiple_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: A,B,C,D,E(String), true(Boolean), 5(Integer), 113(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9008(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9008, 1, multiple_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: A,B,C,D(String), true(Boolean), 5(Integer), 114(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9009(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9009, 1, multiple_choice, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: A,B,C,D(String), true(Boolean), 5(Integer), 115(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9010(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9010, 1, multiple_choice, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: A,B,C,D(String), true(Boolean), 5(Integer), 116(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9011(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9011, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: true(String), true(Boolean), 5(Integer), 117(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9012(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9012, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: false(String), true(Boolean), 5(Integer), 118(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9013(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9013, 1, true_false, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: true(String), true(Boolean), 5(Integer), 119(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9014(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9014, 1, true_false, medium, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: false(String), true(Boolean), 5(Integer), 120(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: SELECT * FROM tb_question_bank WHERE id = ?
+==> Parameters: 9015(Long)
+<==    Columns: id, course_id, question_type, difficulty, content, options, answer, explanation, score, tags, knowledge_points, usage_count, creator_id, creator_name, status, create_time, update_time
+<==        Row: 9015, 1, true_false, easy, <<BLOB>>, <<BLOB>>, <<BLOB>>, <<BLOB>>, 5, null, null, 0, 1, ç®¡ç†å‘˜, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_answer SET student_answer = ?, is_correct = ?, score = ? WHERE id = ?
+==> Parameters: false(String), true(Boolean), 5(Integer), 121(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b] from current transaction
+==>  Preparing: UPDATE tb_student_exam SET status = ?, submit_time = ?, total_score = ?, objective_score = ?, subjective_score = ?, grader_id = ?, grader_name = ?, grade_time = ?, feedback = ? WHERE id = ?
+==> Parameters: submitted(String), 2025-11-25T17:01:46.884206(LocalDateTime), null, 75(Integer), null, null, null, null, null, 11(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Transaction synchronization committing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6349602b]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@73d0a20a] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1142335186 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_student_exam WHERE id = ?
+==> Parameters: 11(Long)
+<==    Columns: id, exam_paper_id, student_id, student_name, student_number, start_time, submit_time, total_score, objective_score, subjective_score, status, ip_address, answer_sheet, grader_id, grader_name, grade_time, feedback
+<==        Row: 11, 999, 5, 演示学生, 20219999, 2025-11-25 17:01:47, 2025-11-25 17:01:47, null, 75, null, submitted, 0:0:0:0:0:0:0:1, <<BLOB>>, null, null, null, <<BLOB>>
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@73d0a20a]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3e7452a1] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@538566409 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_student_exam WHERE student_id = ? ORDER BY start_time DESC
+==> Parameters: 5(Long)
+<==    Columns: id, exam_paper_id, student_id, student_name, student_number, start_time, submit_time, total_score, objective_score, subjective_score, status, ip_address, answer_sheet, grader_id, grader_name, grade_time, feedback
+<==        Row: 11, 999, 5, 演示学生, 20219999, 2025-11-25 17:01:47, 2025-11-25 17:01:47, null, 75, null, submitted, 0:0:0:0:0:0:0:1, <<BLOB>>, null, null, null, <<BLOB>>
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3e7452a1]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@15be7b72] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@2113484852 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_discussion WHERE course_id = ? AND status = 'active' ORDER BY is_pinned DESC, create_time DESC
+==> Parameters: 1(Long)
+<==    Columns: id, course_id, course_name, title, content, topic_type, author_id, author_name, author_role, view_count, reply_count, is_pinned, is_resolved, tags, status, create_time, update_time
+<==        Row: 5, 1, Java企业级开发, [自动化] Spring Boot 问题, <<BLOB>>, question, 4, 脚本学生, student, 0, 1, 0, 0, null, active, 2025-11-25 07:25:31, 2025-11-25 07:25:31
+<==        Row: 4, 1, Java企业级开发, [自动化] Spring Boot 问题, <<BLOB>>, question, 4, 脚本学生, student, 0, 0, 0, 0, null, active, 2025-11-25 07:13:28, 2025-11-25 07:13:28
+<==        Row: 1, 1, Java程序设计, Java多线程如何实现?, <<BLOB>>, question, 1, 张三, student, 45, 3, 0, 0, Java,多线程, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==        Row: 2, 1, Java程序设计, Java集合框架学习资料分享, <<BLOB>>, sharing, 2, 李四, student, 68, 5, 0, 0, Java,集合框架, active, 2025-11-24 14:40:07, 2025-11-24 14:40:07
+<==      Total: 4
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@15be7b72]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@23cb229] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@124836441 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: INSERT INTO tb_discussion (course_id, course_name, title, content, topic_type, author_id, author_name, author_role, status) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+==> Parameters: 1(Long), Java企业级开发(String), [自动化] Spring Boot 问题(String), 自动化脚本示例提问(String), question(String), 4(Long), 脚本学生(String), STUDENT(String), active(String)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@23cb229]
+Creating a new SqlSession
+Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@66f42ecf]
+JDBC Connection [HikariProxyConnection@616509546 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will be managed by Spring
+==>  Preparing: INSERT INTO tb_discussion_reply (discussion_id, parent_id, content, author_id, author_name, author_role, status) VALUES (?, ?, ?, ?, ?, ?, ?)
+==> Parameters: 6(Long), null, 这里是自动化脚本的回答(String), 2(Long), 教师账号(String), TEACHER(String), active(String)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@66f42ecf]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@66f42ecf] from current transaction
+==>  Preparing: UPDATE tb_discussion SET reply_count = reply_count + 1 WHERE id = ?
+==> Parameters: 6(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@66f42ecf]
+Transaction synchronization committing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@66f42ecf]
+Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@66f42ecf]
+Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@66f42ecf]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1e4bb3e5] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1753060052 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_discussion_reply WHERE discussion_id = ? AND status = 'active' ORDER BY is_accepted DESC, like_count DESC, create_time ASC
+==> Parameters: 6(Long)
+<==    Columns: id, discussion_id, parent_id, content, author_id, author_name, author_role, is_accepted, like_count, status, create_time, update_time
+<==        Row: 7, 6, null, <<BLOB>>, 2, 教师账号, teacher, 0, 0, active, 2025-11-25 09:01:46, 2025-11-25 09:01:46
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1e4bb3e5]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7286bf58] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@478795670 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_learning_progress WHERE student_id = ? AND resource_id = ?
+==> Parameters: 4(Long), 1001(Long)
+<==    Columns: id, student_id, course_id, resource_id, resource_type, progress_percent, duration_seconds, last_position, is_completed, complete_time, last_study_time
+<==        Row: 6, 4, 2, 1001, video, 85, 600, 00:10:00, 0, null, 2025-11-25 07:25:31
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7286bf58]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@33cf93bb] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1953797861 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: UPDATE tb_learning_progress SET progress_percent = ?, duration_seconds = ?, last_position = ?, is_completed = ?, complete_time = ? WHERE id = ?
+==> Parameters: 85(Integer), 1200(Integer), 00:10:00(String), false(Boolean), null, 6(Long)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@33cf93bb]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@739edcb1] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@354245723 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_learning_progress WHERE student_id = ? AND course_id = ?
+==> Parameters: 4(Long), 3(Long)
+<==      Total: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@739edcb1]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@669e634c] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1732104148 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_learning_progress WHERE student_id = ? AND resource_id = ?
+==> Parameters: 4(Long), 1001(Long)
+<==    Columns: id, student_id, course_id, resource_id, resource_type, progress_percent, duration_seconds, last_position, is_completed, complete_time, last_study_time
+<==        Row: 6, 4, 2, 1001, video, 85, 1200, 00:10:00, 0, null, 2025-11-25 09:01:46
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@669e634c]
+Creating a new SqlSession
+Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@af02a3f]
+JDBC Connection [HikariProxyConnection@1785964335 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will be managed by Spring
+==>  Preparing: SELECT * FROM tb_file_preview WHERE viewer_id = ? AND resource_id = ?
+==> Parameters: 4(Long), 2001(Long)
+<==    Columns: id, resource_id, resource_type, file_url, preview_url, file_type, file_size, preview_type, conversion_status, viewer_id, viewer_name, view_count, last_view_time, create_time
+<==        Row: 4, 2001, resource, storage/resources/documents/课件/demo.pdf, /preview/demo.pdf, pdf, 2048576, online, success, 4, 脚本学生, 2, 2025-11-25 15:25:31, 2025-11-25 07:13:29
+<==      Total: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@af02a3f]
+Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@af02a3f] from current transaction
+==>  Preparing: UPDATE tb_file_preview SET conversion_status = ?, preview_url = ?, view_count = ?, last_view_time = ? WHERE id = ?
+==> Parameters: success(String), /preview/demo.pdf(String), 3(Integer), 2025-11-25T17:01:47.067830(LocalDateTime), 4(Long)
+<==    Updates: 1
+Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@af02a3f]
+Transaction synchronization committing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@af02a3f]
+Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@af02a3f]
+Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@af02a3f]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@76039e09] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1728262520 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_file_preview WHERE id = ?
+==> Parameters: 4(Long)
+<==    Columns: id, resource_id, resource_type, file_url, preview_url, file_type, file_size, preview_type, conversion_status, viewer_id, viewer_name, view_count, last_view_time, create_time
+<==        Row: 4, 2001, resource, storage/resources/documents/课件/demo.pdf, /preview/demo.pdf, pdf, 2048576, online, success, 4, 脚本学生, 3, 2025-11-25 17:01:47, 2025-11-25 07:13:29
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@76039e09]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@d1b9924] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1728232792 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: UPDATE tb_file_preview SET conversion_status = ?, preview_url = ?, view_count = ?, last_view_time = ? WHERE id = ?
+==> Parameters: success(String), /preview/demo.pdf(String), 3(Integer), 2025-11-25T17:01:47(LocalDateTime), 4(Long)
+<==    Updates: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@d1b9924]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@69c5353d] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@651702773 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_file_preview WHERE viewer_id = ?
+==> Parameters: 4(Long)
+<==    Columns: id, resource_id, resource_type, file_url, preview_url, file_type, file_size, preview_type, conversion_status, viewer_id, viewer_name, view_count, last_view_time, create_time
+<==        Row: 4, 2001, resource, storage/resources/documents/课件/demo.pdf, /preview/demo.pdf, pdf, 2048576, online, success, 4, 脚本学生, 3, 2025-11-25 17:01:47, 2025-11-25 07:13:29
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@69c5353d]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1b3b4a70] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@516257522 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM user WHERE id = ?
+==> Parameters: 4(Long)
+<==    Columns: id, username, password, real_name, email, phone, role, avatar, status, create_time, update_time
+<==        Row: 4, student001, $2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi, 王同学, wang@zjut.edu.cn, null, STUDENT, null, 1, 2025-11-24 15:07:51, 2025-11-24 15:07:51
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1b3b4a70]
+Creating a new SqlSession
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@18497d0] was not registered for synchronization because synchronization is not active
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1323f8ed] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1310094112 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+JDBC Connection [HikariProxyConnection@320266620 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT * FROM tb_student_exam WHERE student_id = ? ORDER BY start_time DESC
+==>  Preparing: SELECT c.* FROM course c INNER JOIN enrollment e ON c.id = e.course_id WHERE e.student_id = ? AND e.status = 1
+==> Parameters: 1(Long)
+==> Parameters: 1(Long)
+<==      Total: 0
+<==    Columns: id, exam_paper_id, student_id, student_name, student_number, start_time, submit_time, total_score, objective_score, subjective_score, status, ip_address, answer_sheet, grader_id, grader_name, grade_time, feedback
+<==        Row: 1, 2, 1, 张三, 2021001, 2025-11-30 14:05:00, 2025-11-30 14:50:00, 45, 25, null, graded, null, <<BLOB>>, null, null, null, <<BLOB>>
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@18497d0]
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1323f8ed]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6ef8d57c] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@423972179 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT * FROM homework_submission WHERE student_id = ?
+==> Parameters: 1(Long)
+<==      Total: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6ef8d57c]
+Creating a new SqlSession
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@f7315cc] was not registered for synchronization because synchronization is not active
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7cd8daf7] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1584431039 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+JDBC Connection [HikariProxyConnection@1878477178 wrapping com.mysql.cj.jdbc.ConnectionImpl@700ad721] will not be managed by Spring
+==>  Preparing: SELECT c.* FROM course c INNER JOIN enrollment e ON c.id = e.course_id WHERE e.student_id = ? AND e.status = 1
+==>  Preparing: SELECT * FROM tb_student_exam WHERE student_id = ? ORDER BY start_time DESC
+==> Parameters: 1(Long)
+==> Parameters: 1(Long)
+<==      Total: 0
+<==    Columns: id, exam_paper_id, student_id, student_name, student_number, start_time, submit_time, total_score, objective_score, subjective_score, status, ip_address, answer_sheet, grader_id, grader_name, grade_time, feedback
+<==        Row: 1, 2, 1, 张三, 2021001, 2025-11-30 14:05:00, 2025-11-30 14:50:00, 45, 25, null, graded, null, <<BLOB>>, null, null, null, <<BLOB>>
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@f7315cc]
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7cd8daf7]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5d684976] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@771154225 wrapping com.mysql.cj.jdbc.ConnectionImpl@41ec1cca] will not be managed by Spring
+==>  Preparing: SELECT * FROM homework_submission WHERE student_id = ?
+==> Parameters: 1(Long)
+<==      Total: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5d684976]
+2025-11-25T17:32:17.686+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m19s986ms).
+2025-11-25T17:40:46.236+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m28s520ms).
+2025-11-25T18:45:38.068+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h4m51s832ms).
+2025-11-25T18:49:52.704+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m14s636ms).
+2025-11-25T18:54:41.722+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m31s88ms).
+2025-11-25T19:10:37.342+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m55s619ms).
+2025-11-25T19:21:43.881+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m6s539ms).
+2025-11-25T19:24:44.919+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m1s39ms).
+2025-11-25T19:41:52.197+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m7s278ms).
+2025-11-25T19:58:17.527+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m55s319ms).
+2025-11-25T20:14:42.541+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m55s7ms).
+2025-11-25T20:30:41.606+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m59s65ms).
+2025-11-25T20:43:10.101+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m58s515ms).
+2025-11-25T20:59:14.488+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m34s376ms).
+2025-11-25T21:14:54.176+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m39s688ms).
+2025-11-25T21:31:22.434+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m58s271ms).
+2025-11-25T21:43:57.251+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m34s817ms).
+2025-11-25T22:00:12.744+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m45s485ms).
+2025-11-25T22:16:43.744+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m986ms).
+2025-11-25T22:32:39.499+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m55s755ms).
+2025-11-25T22:42:54.271+08:00  WARN 67124 --- [back] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m44s760ms).
+2025-11-25T22:59:42.656+08:00  INFO 67124 --- [back] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 65 class path changes (0 additions, 65 deletions, 0 modifications)
+2025-11-25T22:59:44.280+08:00  WARN 67124 --- [back] [       Thread-5] org.apache.tomcat.util.net.Acceptor      : The acceptor thread [http-nio-8080-Acceptor] did not stop cleanly
+2025-11-25T22:59:44.294+08:00  INFO 67124 --- [back] [       Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-25T22:59:44.299+08:00  INFO 67124 --- [back] [       Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2025-11-25T22:59:44.347+08:00  INFO 67124 --- [back] [  restartedMain] cn.edu.zjut.back.BackApplication         : Starting BackApplication using Java 23.0.2 with PID 67124 (started by xueshizhuo in /Users/xueshizhuo/Documents/all_实验/大三上/javaee/课设开发归档/code/back)
+2025-11-25T22:59:44.347+08:00  INFO 67124 --- [back] [  restartedMain] cn.edu.zjut.back.BackApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-11-25T22:59:44.358+08:00 ERROR 67124 --- [back] [  restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+java.lang.IllegalArgumentException: Docker Compose file '/Users/xueshizhuo/Documents/all_实验/大三上/javaee/课设开发归档/code/back/./compose.yaml' does not exist
+	at org.springframework.util.Assert.isTrue(Assert.java:129) ~[spring-core-6.1.14.jar:6.1.14]
+	at org.springframework.boot.docker.compose.core.DockerComposeFile.of(DockerComposeFile.java:112) ~[spring-boot-docker-compose-3.3.5.jar:3.3.5]
+	at org.springframework.boot.docker.compose.core.DockerComposeFile.find(DockerComposeFile.java:99) ~[spring-boot-docker-compose-3.3.5.jar:3.3.5]
+	at org.springframework.boot.docker.compose.lifecycle.DockerComposeLifecycleManager.getComposeFile(DockerComposeLifecycleManager.java:148) ~[spring-boot-docker-compose-3.3.5.jar:3.3.5]
+	at org.springframework.boot.docker.compose.lifecycle.DockerComposeLifecycleManager.start(DockerComposeLifecycleManager.java:109) ~[spring-boot-docker-compose-3.3.5.jar:3.3.5]
+	at org.springframework.boot.docker.compose.lifecycle.DockerComposeListener.onApplicationEvent(DockerComposeListener.java:53) ~[spring-boot-docker-compose-3.3.5.jar:3.3.5]
+	at org.springframework.boot.docker.compose.lifecycle.DockerComposeListener.onApplicationEvent(DockerComposeListener.java:35) ~[spring-boot-docker-compose-3.3.5.jar:3.3.5]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.doInvokeListener(SimpleApplicationEventMulticaster.java:185) ~[spring-context-6.1.14.jar:6.1.14]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.invokeListener(SimpleApplicationEventMulticaster.java:178) ~[spring-context-6.1.14.jar:6.1.14]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.multicastEvent(SimpleApplicationEventMulticaster.java:156) ~[spring-context-6.1.14.jar:6.1.14]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.multicastEvent(SimpleApplicationEventMulticaster.java:138) ~[spring-context-6.1.14.jar:6.1.14]
+	at org.springframework.boot.context.event.EventPublishingRunListener.multicastInitialEvent(EventPublishingRunListener.java:136) ~[spring-boot-3.3.5.jar:3.3.5]
+	at org.springframework.boot.context.event.EventPublishingRunListener.contextLoaded(EventPublishingRunListener.java:98) ~[spring-boot-3.3.5.jar:3.3.5]
+	at org.springframework.boot.SpringApplicationRunListeners.lambda$contextLoaded$4(SpringApplicationRunListeners.java:72) ~[spring-boot-3.3.5.jar:3.3.5]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at org.springframework.boot.SpringApplicationRunListeners.doWithListeners(SpringApplicationRunListeners.java:118) ~[spring-boot-3.3.5.jar:3.3.5]
+	at org.springframework.boot.SpringApplicationRunListeners.doWithListeners(SpringApplicationRunListeners.java:112) ~[spring-boot-3.3.5.jar:3.3.5]
+	at org.springframework.boot.SpringApplicationRunListeners.contextLoaded(SpringApplicationRunListeners.java:72) ~[spring-boot-3.3.5.jar:3.3.5]
+	at org.springframework.boot.SpringApplication.prepareContext(SpringApplication.java:433) ~[spring-boot-3.3.5.jar:3.3.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334) ~[spring-boot-3.3.5.jar:3.3.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363) ~[spring-boot-3.3.5.jar:3.3.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352) ~[spring-boot-3.3.5.jar:3.3.5]
+	at cn.edu.zjut.back.BackApplication.main(BackApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.3.5.jar:3.3.5]
+

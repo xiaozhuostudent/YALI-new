@@ -1,0 +1,50 @@
+services:
+  judge0-db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: judge0
+      POSTGRES_PASSWORD: judge0
+      POSTGRES_DB: judge0
+    volumes:
+      - judge0-db-data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  judge0-redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+
+  judge0-api:
+    image: judge0/judge0:latest
+    platform: linux/amd64
+    ports:
+      - "2358:2358"
+    environment:
+      - RAILS_ENV=production
+      - DATABASE_URL=postgres://judge0:judge0@judge0-db:5432/judge0
+      - REDIS_HOST=judge0-redis
+      - REDIS_PORT=6379
+      - ALLOW_ORIGINS=*
+      - SUBMISSION_CACHE_DURATION=1
+    depends_on:
+      - judge0-db
+      - judge0-redis
+    restart: unless-stopped
+
+  judge0-worker:
+    image: judge0/judge0:latest
+    platform: linux/amd64
+    command: ["./scripts/workers"]
+    environment:
+      - RAILS_ENV=production
+      - DATABASE_URL=postgres://judge0:judge0@judge0-db:5432/judge0
+      - REDIS_HOST=judge0-redis
+      - REDIS_PORT=6379
+    depends_on:
+      - judge0-db
+      - judge0-redis
+      - judge0-api
+    restart: unless-stopped
+    privileged: true
+
+volumes:
+  judge0-db-data:

@@ -1,0 +1,182 @@
+[
+  {
+    "courseId": 1,
+    "questionType": "single_choice",
+    "content": "以下哪个不是Java的基本数据类型？",
+    "options": "A. int;B. float;C. String;D. boolean",
+    "answer": "C",
+    "score": 5,
+    "difficulty": 1,
+    "explanation": "String是引用类型，不是基本数据类型。Java有8种基本数据类型：byte、short、int、long、float、double、char、boolean"
+  },
+  {
+    "courseId": 1,
+    "questionType": "single_choice",
+    "content": "Java中哪个关键字用于继承？",
+    "options": "A. implements;B. extends;C. inherits;D. super",
+    "answer": "B",
+    "score": 5,
+    "difficulty": 1,
+    "explanation": "extends关键字用于类的继承，implements用于接口的实现"
+  },
+  {
+    "courseId": 1,
+    "questionType": "single_choice",
+    "content": "以下哪个修饰符可以使成员变量只在本类中访问？",
+    "options": "A. public;B. protected;C. private;D. default",
+    "answer": "C",
+    "score": 5,
+    "difficulty": 2,
+    "explanation": "private修饰的成员只能在本类中访问，这是最严格的访问控制"
+  },
+  {
+    "courseId": 1,
+    "questionType": "multiple_choice",
+    "content": "以下哪些是Java的集合框架接口？",
+    "options": "A. List;B. Set;C. Map;D. Array",
+    "answer": "A,B,C",
+    "score": 10,
+    "difficulty": 2,
+    "explanation": "List、Set、Map都是Java集合框架的核心接口，Array是数组，不属于集合框架"
+  },
+  {
+    "courseId": 1,
+    "questionType": "multiple_choice",
+    "content": "关于Java多态，以下说法正确的是？",
+    "options": "A. 多态是面向对象的特性之一;B. 方法重载是多态的体现;C. 方法重写是多态的体现;D. 多态可以提高代码的可扩展性",
+    "answer": "A,B,C,D",
+    "score": 10,
+    "difficulty": 3,
+    "explanation": "多态包括编译时多态（方法重载）和运行时多态（方法重写），是面向对象的重要特性"
+  },
+  {
+    "courseId": 1,
+    "questionType": "multiple_choice",
+    "content": "以下哪些是String类的特点？",
+    "options": "A. 不可变性;B. 线程安全;C. 存储在常量池;D. 可以被继承",
+    "answer": "A,B,C",
+    "score": 10,
+    "difficulty": 2,
+    "explanation": "String类是final的不可被继承，具有不可变性，多个引用可以共享同一个字符串常量，因此是线程安全的"
+  },
+  {
+    "courseId": 1,
+    "questionType": "true_false",
+    "content": "Java支持多重继承",
+    "options": "",
+    "answer": "错",
+    "score": 5,
+    "difficulty": 1,
+    "explanation": "Java不支持类的多重继承，但支持接口的多重实现。一个类只能继承一个父类，但可以实现多个接口"
+  },
+  {
+    "courseId": 1,
+    "questionType": "true_false",
+    "content": "抽象类可以被实例化",
+    "options": "",
+    "answer": "错",
+    "score": 5,
+    "difficulty": 1,
+    "explanation": "抽象类不能被实例化，只能被继承。抽象类的目的是为子类提供通用的模板"
+  },
+  {
+    "courseId": 1,
+    "questionType": "true_false",
+    "content": "接口中的方法默认是public abstract的",
+    "options": "",
+    "answer": "对",
+    "score": 5,
+    "difficulty": 2,
+    "explanation": "接口中的方法默认都是public abstract的，即使不写这些修饰符，编译器也会自动添加"
+  },
+  {
+    "courseId": 1,
+    "questionType": "true_false",
+    "content": "静态方法可以访问非静态成员变量",
+    "options": "",
+    "answer": "错",
+    "score": 5,
+    "difficulty": 2,
+    "explanation": "静态方法属于类，不属于对象，因此不能直接访问非静态成员变量。要访问非静态成员必须先创建对象"
+  },
+  {
+    "courseId": 1,
+    "questionType": "fill_blank",
+    "content": "Java中实现线程的两种方式是：继承___类和实现___接口",
+    "options": "",
+    "answer": "Thread;Runnable",
+    "score": 10,
+    "difficulty": 2,
+    "explanation": "Java创建线程有两种方式：1.继承Thread类 2.实现Runnable接口。推荐使用Runnable接口，因为Java不支持多继承"
+  },
+  {
+    "courseId": 1,
+    "questionType": "fill_blank",
+    "content": "Java中处理异常的关键字有___、___、___、___和___",
+    "options": "",
+    "answer": "try;catch;finally;throw;throws",
+    "score": 10,
+    "difficulty": 2,
+    "explanation": "异常处理的五个关键字：try用于监视代码块，catch用于捕获异常，finally用于必定执行的代码，throw用于抛出异常，throws用于声明方法可能抛出的异常"
+  },
+  {
+    "courseId": 1,
+    "questionType": "short_answer",
+    "content": "请简述Java中ArrayList和LinkedList的区别及各自的适用场景",
+    "options": "",
+    "answer": "ArrayList基于动态数组实现，查询快O(1)，插入删除慢O(n)；LinkedList基于双向链表实现，插入删除快O(1)，查询慢O(n)。ArrayList适合频繁查询的场景，LinkedList适合频繁插入删除的场景",
+    "score": 15,
+    "difficulty": 2,
+    "explanation": "ArrayList内部使用数组存储元素，支持随机访问，查询效率高；LinkedList使用链表存储，不支持随机访问，但插入删除时不需要移动元素"
+  },
+  {
+    "courseId": 1,
+    "questionType": "short_answer",
+    "content": "什么是Java的垃圾回收机制？请简述其工作原理",
+    "options": "",
+    "answer": "Java的垃圾回收(GC)是自动内存管理机制，通过识别和回收不再使用的对象来释放内存。主要工作原理：1.标记阶段：遍历所有可达对象并标记 2.清除阶段：回收未被标记的对象 3.使用分代收集策略，将对象分为新生代和老年代，提高回收效率",
+    "score": 15,
+    "difficulty": 3,
+    "explanation": "GC自动管理内存，程序员无需手动释放。常见的GC算法有：标记-清除、标记-整理、复制算法等"
+  },
+  {
+    "courseId": 1,
+    "questionType": "short_answer",
+    "content": "请解释Java中的==和equals()的区别",
+    "options": "",
+    "answer": "==是运算符，用于比较基本数据类型的值是否相等，或比较引用类型的地址是否相同；equals()是Object类的方法，默认比较对象地址，但可以被重写来比较对象内容。String、Integer等类已重写equals()方法来比较内容",
+    "score": 15,
+    "difficulty": 2,
+    "explanation": "使用==比较引用类型时，比较的是内存地址；使用equals()比较时，如果类重写了该方法，则按重写的逻辑比较"
+  },
+  {
+    "courseId": 1,
+    "questionType": "programming",
+    "content": "编写一个Java方法，实现字符串反转功能。要求：输入\"hello\"，输出\"olleh\"",
+    "options": "",
+    "answer": "public String reverseString(String str) {\n    if (str == null || str.length() <= 1) {\n        return str;\n    }\n    StringBuilder sb = new StringBuilder(str);\n    return sb.reverse().toString();\n}",
+    "score": 20,
+    "difficulty": 1,
+    "explanation": "使用StringBuilder的reverse()方法最简单高效。也可以使用双指针、递归等方法实现"
+  },
+  {
+    "courseId": 1,
+    "questionType": "programming",
+    "content": "编写一个Java方法，判断一个整数是否为回文数。例如：121是回文数，123不是回文数",
+    "options": "",
+    "answer": "public boolean isPalindrome(int x) {\n    if (x < 0) return false;\n    int original = x;\n    int reversed = 0;\n    while (x != 0) {\n        reversed = reversed * 10 + x % 10;\n        x /= 10;\n    }\n    return original == reversed;\n}",
+    "score": 20,
+    "difficulty": 2,
+    "explanation": "通过数学方法反转数字，然后与原数比较。也可以转换为字符串后比较"
+  },
+  {
+    "courseId": 1,
+    "questionType": "programming",
+    "content": "实现一个单例模式的类（使用双重检查锁定）",
+    "options": "",
+    "answer": "public class Singleton {\n    private static volatile Singleton instance;\n    private Singleton() {}\n    public static Singleton getInstance() {\n        if (instance == null) {\n            synchronized (Singleton.class) {\n                if (instance == null) {\n                    instance = new Singleton();\n                }\n            }\n        }\n        return instance;\n    }\n}",
+    "score": 25,
+    "difficulty": 3,
+    "explanation": "双重检查锁定的单例模式：第一次检查避免不必要的同步，synchronized保证线程安全，第二次检查防止重复创建，volatile防止指令重排序"
+  }
+]
