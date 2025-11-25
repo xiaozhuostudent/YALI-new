@@ -13,6 +13,8 @@ unset ALL_PROXY
 unset no_proxy
 unset NO_PROXY
 
+
+
 echo "✅ 代理已关闭"
 echo ""
 echo "📋 当前代理状态:"
